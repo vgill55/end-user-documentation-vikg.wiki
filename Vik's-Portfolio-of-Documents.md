@@ -1,3 +1,9 @@
+# Table of Contents
+1. [My Topic Title] (#Technical-Writing-Introduction)
+2. [Example of Technical Document] (#Example-of-Technical-Document)
+
+
+
 # Technical Writing Introduction
 ## Example of Technical Document
 Software manual 
